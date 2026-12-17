@@ -13,7 +13,7 @@
     "react-i18next": "^11.2.2",
     "react-redux": "7.1.0",
     "react-router-dom": "5.1.2",
-    "react-scripts": "3.2.0",
+    "react-scripts": "5.0.1",
     "react-scripts-ts": "4.0.8",
     "redux": "4.0.4",
     "redux-devtools-extension": "2.13.8",
